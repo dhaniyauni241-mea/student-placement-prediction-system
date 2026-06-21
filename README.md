@@ -1,2 +1,29 @@
-# student-placement-prediction-system
-🎓 Machine Learning-based Student Placement Prediction System using Random Forest, Streamlit, and FastAPI to predict student placement outcomes based on academic performance, skills, and internship experience.
+# 🎓 Student Placement Prediction System
+
+## Overview
+This project predicts whether a student is likely to be placed based on academic and skill-related factors.
+
+## Features
+- Machine Learning Prediction
+- Streamlit Web Application
+- FastAPI REST API
+- Client Testing Script
+
+## Technologies
+- Python
+- Pandas
+- Scikit-learn
+- Streamlit
+- FastAPI
+- Uvicorn
+
+## Inputs
+- CGPA
+- Aptitude Score
+- Communication Score
+- Internships
+- Technical Skills Score
+
+## Output
+- Placed
+- Not Placed
